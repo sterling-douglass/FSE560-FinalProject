@@ -1,0 +1,7 @@
+text,intent,confidence,source_file,subject
+"Hi PULSE team, I haven't heard back about my UGTA application — can you check the status?",Hiring Status,1.00,SAMPLE,Hiring status check
+"My dashboard says I have an outstanding step but I don't know which one. What should I do?",Missing Step,1.00,SAMPLE,Missing onboarding step
+"My Canvas training shows incomplete even though I finished it. Help?",Canvas Training,1.00,SAMPLE,Canvas training stuck
+"When will I get my first paycheck? I started two weeks ago.",Payroll Question,1.00,SAMPLE,Payroll timing
+"How many hours per week can a UGTA work during the semester?",General FAQ,1.00,SAMPLE,UGTA hours question
+"My supervisor is harassing me and I need to file a Title IX complaint.",Escalation Needed,1.00,SAMPLE,Sensitive escalation

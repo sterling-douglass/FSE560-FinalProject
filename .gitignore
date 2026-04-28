@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------------------
+# FSE 560 — PULSE Student Support AI Agent
+# Public repo: code only. NO real student/staff data is committed.
+# ---------------------------------------------------------------------------
+
+# ---- Sensitive PULSE data ------------------------------------------------
+# Real student-support email exports (auto-labeled and review queues).
+emails_labeled.csv
+emails_for_review.csv
+
+# Anything in a Gmail/ folder anywhere in the tree is raw email export.
+Gmail/
+**/Gmail/
+
+# Real PULSE work-instruction sources (Word docs).
+PULSE Work Instr*/
+**/PULSE Work Instr*/
+
+# Knowledge base built from the work instructions — contains real policy text.
+model_artifacts/knowledge_base.json
+
+# Trained model artifacts. The TF-IDF vocabulary in vectorizer.joblib
+# contains tokens drawn from real emails (including names), and mlp.pt
+# is downstream of the same corpus. Do not publish.
+model_artifacts/mlp.pt
+model_artifacts/vectorizer.joblib
+
+# ---- Allowed under model_artifacts/ -------------------------------------
+# These are safe to commit (numbers and rendered figures only):
+#   model_artifacts/metrics.json
+#   model_artifacts/comparison_metrics.json
+#   model_artifacts/confusion_matrix.png
+#   model_artifacts/architecture.png
+
+# ---- Standard Python excludes -------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+
+# ---- IDE / OS noise -----------------------------------------------------
+.vscode/
+.idea/
+*.swp
